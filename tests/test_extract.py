@@ -3,9 +3,8 @@ from types import SimpleNamespace
 import pytest
 from pydantic import ValidationError
 
-from jobradar.extract import extract_job_ad
-from jobradar.models import Importance
-
+from jobradar.extract import extract_job_ad, extract_profile
+from jobradar.models import Degree, Importance
 
 def fake_client(reply: str):
     """Stands in for Groq, so tests are free and need no internet."""
@@ -34,3 +33,9 @@ def test_bad_reply_is_rejected():
 def test_empty_ad_is_rejected():
     with pytest.raises(ValueError, match="empty"):
         extract_job_ad("   ", client=fake_client("{}"))
+
+def test_cv_becomes_a_profile():
+    reply = '{"languages": ["English"], "degree": "bachelor", "years_experience": 1.5, "skills": ["Python"]}'
+    profile = extract_profile("some cv", client=fake_client(reply))
+    assert profile.degree is Degree.BACHELOR
+    assert profile.years_experience == 1.5

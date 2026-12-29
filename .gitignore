@@ -1,6 +1,7 @@
 .venv/
 .env
 cv.txt
+profile.json
 ads/real*.txt
 __pycache__/
 .pytest_cache/
