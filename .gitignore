@@ -1,0 +1,7 @@
+.venv/
+.env
+cv.txt
+ads/real*.txt
+__pycache__/
+.pytest_cache/
+.DS_Store

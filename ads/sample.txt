@@ -1,0 +1,12 @@
+Data Trainee, Summer 2027
+Example Oy, Helsinki
+
+We are looking for a trainee to join our data team. You will build data
+pipelines in Python and SQL and help automate reporting.
+
+We expect:
+- Ongoing Bachelor's or Master's studies in IT or a related field
+- Basic skills in Python, SQL and Git
+- Fluent English. Finnish is considered an advantage.
+
+Apply by 31 January 2027.
