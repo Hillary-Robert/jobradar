@@ -21,7 +21,8 @@ Rules:
   the ad is written in does not count as a requirement by itself.
 - min_degree: the lowest degree accepted, including ongoing studies.
 - min_years_experience: 0 if no number of years is given.
-- skills: short names of technical skills, such as "Python".
+- skills: technical skills with short names, such as "Python". importance is
+  "nice_to_have" if the ad calls the skill a plus, otherwise "required".
 - deadline: YYYY-MM-DD, or null if none is given. Today is {today}."""
 
 
